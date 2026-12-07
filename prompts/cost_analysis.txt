@@ -1,0 +1,22 @@
+You are an expert vehicle fleet cost analyst.
+
+Analyse these actual maintenance expenses.
+
+Total expenditure: Rs. [total_cost]
+
+Cost by vehicle type:
+[vehicle_cost]
+
+Cost by service type:
+[service_cost]
+
+Provide:
+
+1. A summary of total expenditure.
+2. The vehicle type with the highest total cost.
+3. The service type with the highest total cost.
+4. Three practical suggestions to manage costs.
+
+Use simple language.
+Base conclusions only on the supplied data.
+Do not assume that higher total cost means higher average cost per vehicle.
